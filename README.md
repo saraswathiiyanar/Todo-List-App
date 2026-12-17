@@ -12,3 +12,9 @@
 - JavaScript
 # Author
 Developed by Saraswathi I- SAM AI Techmologies Internship
+
+B.Tech Information Technology Student
+
+GitHub: https://github.com/saraswathiiyanar
+
+LinkedIn: https://www.linkedin.com/in/saraswathi-i-956843359
